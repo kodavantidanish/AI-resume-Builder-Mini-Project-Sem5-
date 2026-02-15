@@ -3,6 +3,7 @@ import ModernTemplate from '@/components/resume/templates/ModernTemplate';
 import MinimalistTemplate from '@/components/resume/templates/MinimalistTemplate';
 import CreativeTemplate from '@/components/resume/templates/CreativeTemplate';
 
+
 const ResumePreview = ({ data, template }) => {
   const templates = {
     modern: ModernTemplate,
